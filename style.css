@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+}
+ul{
+    margin: 0;
+}
+.heading {
+  text-align: center;
+  color: violet;
+}
+h1 {
+  text-decoration: underline;
+}
+.blue{
+    color: blue;
+}
+code{
+    font-size: 1.5em;
+}
+.wrapper{
+    background-image: url(./blue-sky-background-and-white-clouds-vector.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: bottom right;
+    padding: 15px;
+}
